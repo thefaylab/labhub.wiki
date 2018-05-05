@@ -1,0 +1,23 @@
+### Fay lab meeting schedule
+
+In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245)  
+Now that Clark's Point Creamery (across the street) is open for the season, let's plan on ice cream after the meetings.  
+
+* 05/08: TBD
+* 05/15: TBD (GF away)
+* 05/22: TBD
+* 05/29: TBD (GF away)
+* 06/05: TBD (GF away)
+* 06/12: Molly Morse MS Defense
+* 06/19: TBD
+* 06/26: TBD
+* 07/03: TBD
+* 07/10: TBD
+* 07/17: TBD
+* 07/24: TBD
+* 07/31: TBD (GF away)
+* 08/07: TBD
+* 08/14: ADMB/TMB developers meeting at SMAST-E. Probable training workshop.
+* 08/21: No Meeting (AFS annual meeting)
+* 08/28: TBD (GF away)
+* 09/04: TBD, Fall semester 2018 kickoff meeting
