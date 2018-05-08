@@ -3,10 +3,10 @@
 In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245)  
 Now that Clark's Point Creamery (across the street) is open for the season, let's plan on ice cream after the meetings.  
 
-* 05/08: TBD
-* 05/15: TBD (GF away)
-* 05/22: TBD
-* 05/29: TBD (GF away)
+* 05/08: Planning
+* 05/15: Ashley practice MS thesis defense (GF away)
+* 05/22: Linear models & Likelihood Lab 1
+* 05/29: Linear models & Likelihood HW 1 (GF away)
 * 06/05: TBD (GF away)
 * 06/12: Molly Morse MS Defense
 * 06/19: TBD
