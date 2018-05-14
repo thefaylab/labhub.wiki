@@ -14,7 +14,7 @@ Now that Clark's Point Creamery (across the street) is open for the season, let'
 * 07/03: TBD
 * 07/10: TBD (TS field work)
 * 07/17: TBD
-* 07/24: TBD (VT and TS field work)
+* 07/24: TBD (VT away, TS field work)
 * 07/31: TBD (GF and VT away)
 * 08/07: TBD
 * 08/14: ADMB/TMB developers meeting at SMAST-E. Probable training workshop.
