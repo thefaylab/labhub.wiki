@@ -8,14 +8,14 @@ Now that Clark's Point Creamery (across the street) is open for the season, let'
 * 05/22: Linear models & Likelihood Lab 1
 * 05/29: Linear models & Likelihood HW 1 (GF away)
 * 06/05: TBD (GF away)
-* 06/12: Molly Morse MS Defense
+* 06/12: Molly Morse MS Defense (VT away)
 * 06/19: TBD
 * 06/26: TBD
 * 07/03: TBD
 * 07/10: TBD
 * 07/17: TBD
-* 07/24: TBD
-* 07/31: TBD (GF away)
+* 07/24: TBD (VT away)
+* 07/31: TBD (GF and VT away)
 * 08/07: TBD
 * 08/14: ADMB/TMB developers meeting at SMAST-E. Probable training workshop.
 * 08/21: No Meeting (AFS annual meeting)
