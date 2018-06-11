@@ -9,10 +9,10 @@ Now that Clark's Point Creamery (across the street) is open for the season, let'
 * 05/29: Linear models & Likelihood HW 1 (GF away)
 * 06/05: TBD (GF away)
 * 06/12: Molly Morse MS Defense (VT away)
-* 06/19: TBD (TS field work, AH away)
+* 06/19: TBD (TS field work, AH away, RW away)
 * 06/26: TBD (TS field work, AH away)
 * 07/03: TBD
-* 07/10: TBD (TS field work)
+* 07/10: TBD (TS field work, RW away)
 * 07/17: TBD
 * 07/24: TBD (VT away, TS field work)
 * 07/31: TBD (GF and VT away)
