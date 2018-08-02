@@ -61,9 +61,9 @@ Maps
 
 (think initially the way to bring this up is just as machinery to get to visuals, a later tutorial might talk about the ggplot mechanics)
 
-### Mapping
-Mapping - creating easy maps to show data layers, probably including info from google maps etc.
-ggmap exercise probably easiest entry point, maybe include reading shapefiles into R (prefer `sf` approach for compatibility with other topics, but `rgdal`/`sp` functions useful too)
+* Mapping
+Creating easy maps to show data layers, probably including info from google maps etc.
+`ggmap` exercise probably easiest entry point, maybe include reading shapefiles into R (prefer `sf` approach for compatibility with other topics, but `rgdal`/`sp` functions useful too)
 
 The above we might be able to do in ~4 tutorials. (thinking there will likely need to be some recaps during sessions)
 
