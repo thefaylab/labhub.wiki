@@ -13,11 +13,12 @@ Now that Clark's Point Creamery (across the street) is open for the season, let'
 * 06/26: Lab 1 (TS field work, AH away)
 * 07/03: Janne Haugen proposal defense
 * 07/10: Lab 2 (TS field work, RW away)
-* 07/17: TBD
+* 07/17: Lecture 3
 * 07/24: TBD (VT away, TS field work)
 * 07/31: TBD (GF and VT away)
 * 08/07: TBD
-* 08/14: ADMB/TMB developers meeting at SMAST-E. Probable training workshop.
+* 08/14: TBD
+* 08/16: AFS practice talks
 * 08/21: No Meeting (AFS annual meeting)
 * 08/28: TBD (GF away)
 * 09/04: TBD, Fall semester 2018 kickoff meeting
