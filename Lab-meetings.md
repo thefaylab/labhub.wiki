@@ -21,4 +21,7 @@ Now that Clark's Point Creamery (across the street) is open for the season, let'
 * 08/16: AFS practice talks
 * 08/21: No Meeting (AFS annual meeting)
 * 08/28: TBD (GF away)
-* 09/04: TBD, Fall semester 2018 kickoff meeting
+* 09/04: Lecture and lab on spatial models, Fall semester 2018 kickoff meeting
+* 09/11: No meeting (AH, RH, TS away)
+* 09/18: More Thorson's course?
+* 09/25: More Thorson's course?
