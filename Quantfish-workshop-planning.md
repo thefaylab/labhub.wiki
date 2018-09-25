@@ -18,13 +18,17 @@ Want to id some folks to teach individual sessions (i.e. not all done by GF & MW
 Useful Data set would be one with spatial information, multiple (>1) measured variable, and some type of grouping structure.
 
 * Data wrangling (split over multiple tutorials) / exploratory data analysis
-1. reading data into R (`read_csv`)
+1. reading data into R (`read_csv`,  `readxl` , read from GoogleDrive)
 2. intro to data frames as objects to work with in R (tibbles)
+   - characters/real/factors
+   - dates, `lubridate`
 3. `dplyr` functions (common API structure- functions are verbs that signal action, 1st argument is a data frame, returns data frame (generally), other arguments reference columns by name)
 4. choose columns (`select`)
 5. choose rows (`filter`)  [use of logicals, multiple conditions, `is.na()`]
 6. magrittr (the pipe!)  i.e. `f(x, y)` is the same as  `x %>% f(y)`
 7. introduce some simple vector-based arithmetic functions (e.g. `sum()`)
+sorting 
+
 --
 8. create/change variables (`mutate`)  [can bring in additional arithmetic functions here, e.g. `mean()`
 9. summarising many rows (`summarise`), one or more variables
@@ -58,16 +62,19 @@ Maps
 5. `geom_histogram` & `geom_point` during data wrangling tut
 6. multipanel plots via faceting
 6. some additional stuff from chap 28 of R4DS
-
+7. saving figures to file  - hi-res figures
 (think initially the way to bring this up is just as machinery to get to visuals, a later tutorial might talk about the ggplot mechanics)
 
 * Mapping
 Creating easy maps to show data layers, probably including info from google maps etc.
 `ggmap` exercise probably easiest entry point, maybe include reading shapefiles into R (prefer `sf` approach for compatibility with other topics, but `rgdal`/`sp` functions useful too)
+Rasters, etc. spatial objects  (multi-dimensional arrays)
+Making polygons
 
 The above we might be able to do in ~4 tutorials. (thinking there will likely need to be some recaps during sessions)
 
 Other topics: (some simple, some more complex...)
+* writing functions
 * R Markdown (could bring this in a tutorial but not have it be the main focus - in fact we could just view Rmarkdown as a default environment for working in R)
 * generalized linear modeling 
 * interactive apps via R Shiny (perhaps the goal would be to turn a previous tut into a web app)
