@@ -1,7 +1,17 @@
 ## Fall 2018, Data analysis using R
 
 Idea is a series of tutorials, to provide people with some simple tools that can facilitate their data analysis and visualization.
-Organizers: G. Fay & M. Winton
+Organizers: G. Fay & M. Winton, R.Wildermuth, J. Cummings
+
+### Tutorial Title topics 
+
+1. what is R? Ecological data analysis in R   (product: map of locations with CPUE for 1 year, fitting a GLM [maturity ogive?])
+2. Reading data into R, creating a histogram/boxplot   (product:  table of summary stats, boxplot/histogram?)
+3. Data wrangling (joins, filter, select, purrr, etc.)
+4. Plotting (product:  data visualization of own dataset?)   [Jonathan?]
+5. Mapping  (product:  Map that uses multiple layers - (from shapefiles, polygons, etc.)    [Megan]
+6. Linear modeling (product: plots of diagnostics, predictive evaluation, model selection, plotting predictions)
+
 
 ### Suggestions for topics / functions, etc.
 Want to id some folks to teach individual sessions (i.e. not all done by GF & MW)
@@ -53,6 +63,7 @@ Histograms
 Boxplots
 Barplots
 Pairplots
+
 Maps
 
 1. ggplot2 package
@@ -66,8 +77,11 @@ Maps
 (think initially the way to bring this up is just as machinery to get to visuals, a later tutorial might talk about the ggplot mechanics)
 
 * Mapping
+making maps in ggplot
 Creating easy maps to show data layers, probably including info from google maps etc.
-`ggmap` exercise probably easiest entry point, maybe include reading shapefiles into R (prefer `sf` approach for compatibility with other topics, but `rgdal`/`sp` functions useful too)
+`ggmap` exercise probably easiest entry point
+reading shapefiles into R (prefer `sf` approach for compatibility with other topics, but `rgdal`/`sp` functions useful too)
+rgeos
 Rasters, etc. spatial objects  (multi-dimensional arrays)
 Making polygons
 
