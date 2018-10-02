@@ -47,7 +47,7 @@ sorting
 12. `count()` , `n()`
 ``
 13. joining data tables together (`left_join()` , this is most common (at least for me), perhaps mention other types of join...)
-14. other functions, `drop_na` , 
+14. other functions, `drop_na` ,
 15. reshaping data (wide/long format), benefits of doing analysis in long format, recording often easier in wide format  (`gather`, `spread`)
 ``
 16. iterations - for loops are slow! purrr `map` functions
