@@ -40,16 +40,15 @@ Useful Data set would be one with spatial information, multiple (>1) measured va
 sorting 
 
 --
+
 8. create/change variables (`mutate`)  [can bring in additional arithmetic functions here, e.g. `mean()`
 9. summarising many rows (`summarise`), one or more variables
 10. summarise across groups (`group_by`), (e.g. do group_by and summarise to obtain group means, sds, etc.)
 11. plotting with multiple groups (e.g. fill with geom_histogram)
 12. `count()` , `n()`
-``
 13. joining data tables together (`left_join()` , this is most common (at least for me), perhaps mention other types of join...)
 14. other functions, `drop_na` ,
 15. reshaping data (wide/long format), benefits of doing analysis in long format, recording often easier in wide format  (`gather`, `spread`)
-``
 16. iterations - for loops are slow! purrr `map` functions
 17. list columns - can start to bring in statistical models now (e.g. t-tests or lm on groups), use of map functions to extract diagnostics from statistical model object (e.g. pull p-value into a separate column)
 18. `unnest`
