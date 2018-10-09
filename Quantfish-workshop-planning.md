@@ -8,7 +8,7 @@ Organizers: G. Fay & M. Winton, R.Wildermuth, J. Cummings
 1. what is R? Ecological data analysis in R   (product: map of locations with CPUE for 1 year, fitting a GLM [maturity ogive?])
 2. Reading data into R, creating a histogram/boxplot   (product:  table of summary stats, boxplot/histogram?)
 3. Data wrangling (joins, filter, select, purrr, etc.)
-4. Plotting (product:  data visualization of own dataset?)   [Jonathan?]
+4. Plotting (product:  data visualization of own dataset?)   [Jonathan]
 5. Mapping  (product:  Map that uses multiple layers - (from shapefiles, polygons, etc.)    [Megan]
 6. Linear modeling (product: plots of diagnostics, predictive evaluation, model selection, plotting predictions)
 
