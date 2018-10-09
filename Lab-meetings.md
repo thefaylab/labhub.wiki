@@ -25,8 +25,8 @@ Now that Clark's Point Creamery (across the street) is open for the season, let'
 * 09/11: No meeting (AH, RH, TS away)
 * 09/18: More Thorson's course?
 * 09/25: Planning fall meetings
-* 10/02: Prepping Data Analysis in R workshops
-* 10/09: Prepping Data Analysis in R workshops
-* 10/16: Prepping Data Analysis in R workshops
+* 10/02: Prepping Data Analysis in R workshops - Data wrangling (Gavin)
+* 10/09: Prepping Data Analysis in R workshops - Visualization (Jonathan)
+* 10/16: Prepping Data Analysis in R workshops - ??
 * 10/23: Prepping Data Analysis in R workshops
 * 10/30: ?
