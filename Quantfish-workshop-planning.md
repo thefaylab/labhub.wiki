@@ -3,6 +3,32 @@
 Idea is a series of tutorials, to provide people with some simple tools that can facilitate their data analysis and visualization.
 Organizers: G. Fay & M. Winton, R.Wildermuth, J. Cummings
 
+### Dates and topics
+Nov 13, 2018: Intro to R
+- Quick teaser/preview of potential uses of R in fisheries science
+
+Nov 20, 2018: R Data Basics
+- Reading in data, including readxl package
+- Data types, including date formatting
+- Simple graphs
+- Viewing tables
+- summarize(), str()
+- R for Data Science (http://r4ds.had.co.nz/index.html)
+  Ch 4: Workflow: basics
+  Ch 6: Workflow: scripts
+- Products:
+  - Histograms, boxplots
+  - Saved script with notes
+
+Nov 27, 2018: R Data Wrangling
+- Joins, subsetting
+- filter(), select(), mutate()
+- R for Data Science Ch 5: Data transformation
+- Products:
+  - Group means summary
+  - Sample size/counts info
+  - "pivot table"-like object
+
 ### Tutorial Title topics 
 
 1. what is R? Ecological data analysis in R   (product: map of locations with CPUE for 1 year, fitting a GLM [maturity ogive?])
