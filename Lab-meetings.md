@@ -1,6 +1,27 @@
 ### Fay lab meeting schedule
 
 In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245)  
+
+#### 2019
+
+* 01/29: Lab meeting: Parameterizing a Bayesian Decision Network (Robert)
+* 02/05: Quantfish woRkshop: Scoping Session [lightning talks] (Megan)
+* 02/12: Quantfish woRkshop: Deeper into ggplot2 (Jonathan)
+* 02/19: Lab meeting: Visit & talk by Catie Alves (UNC)
+* 02/26: Lab meeting:
+* 03/05: Quantfish woRkshop:
+* 03/12: SPRING BREAK 
+* 03/19: Quantfish woRkshop:
+* 03/26: Lab meeting:
+* 04/02: Quantfish woRkshop:
+* 04/09: Lab meeting:
+* 04/16: Lab meeting:
+* 04/23: Quantfish woRkshop:
+* 04/30: Lab meeting:
+* 05/07: Lab meeting: End of Semester get-together
+
+
+#### 2018
 Now that Clark's Point Creamery (across the street) is open for the season, let's plan on ice cream after the meetings.  
 
 * 05/08: Planning
@@ -27,6 +48,10 @@ Now that Clark's Point Creamery (across the street) is open for the season, let'
 * 09/25: Planning fall meetings
 * 10/02: Prepping Data Analysis in R workshops - Data wrangling (Gavin)
 * 10/09: Prepping Data Analysis in R workshops - Visualization (Jonathan)
-* 10/16: Prepping Data Analysis in R workshops - ??
-* 10/23: Prepping Data Analysis in R workshops
-* 10/30: ?
+* 10/16: Prepping Data Analysis in R workshops - 
+* 10/23: Prepping Data Analysis in R workshops - 
+* 10/30: 
+* 11/13: Quantfish woRkshop #1: Introduction (Gavin)
+* 11/20: Quantfish woRkshop #2: Data basics (Robert)
+* 11/27: Quantfish woRkshop #3: Data wrangling (Megan)
+* 12/04: Quantfish woRkshop #4: Data Transformation (Gavin)
