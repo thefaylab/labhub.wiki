@@ -12,7 +12,7 @@ In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245)
 * 03/05: Quantfish woRkshop:
 * 03/12: SPRING BREAK 
 * 03/19: Quantfish woRkshop:
-* 03/26: Lab meeting:
+* 03/26: Lab meeting: Preparing a budget for a research grant proposal: stock assessment with $$ (Gavin)
 * 04/02: Quantfish woRkshop: Big data and sparklyr (Tammy)
 * 04/09: Lab meeting:
 * 04/16: Lab meeting:
