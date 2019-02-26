@@ -9,7 +9,7 @@ In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245)
 * 02/12: Quantfish woRkshop: Deeper into ggplot2 (Jonathan)
 * 02/19: Lab meeting: Visit & talk by Catie Alves (UNC)
 * 02/26: Lab meeting: Overview of Stellwagen Bank NMS Research (Tammy)
-* 03/05: Quantfish woRkshop:
+* 03/05: Quantfish woRkshop: Shiny (Jonathan)
 * 03/12: SPRING BREAK 
 * 03/19: Quantfish woRkshop:
 * 03/26: Lab meeting: Preparing a budget for a research grant proposal: stock assessment with $$ (Gavin)
