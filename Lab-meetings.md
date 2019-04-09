@@ -17,7 +17,7 @@ In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245)
 * 04/09: Lab meeting: review a paper (Amanda) [TS, JC away]
 * 04/16: Lab meeting: RW results go-through 
 * 04/23: Quantfish woRkshop: Mapping using ggplot2 (Amanda) [TS away]
-* 04/30: Lab meeting: [GF RW away]
+* 04/30: Lab meeting: Ashley Weston? [GF RW away]
 * 05/07: Lab meeting: End of Semester get-together (Brothers Artisan)
 
 ask C. O'Keefe 
