@@ -2,7 +2,21 @@
 
 In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245)  
 
-#### 2019
+#### brainstorming for summer 2019
+Ideas from 05/07 mtg (and others)
+* mini-presentations from all
+* presentation from Ashleigh on MS work
+* visit to the Auction
+* sf woRkshop (Sean Hardison)
+* quantfish woRkshops: revisit Intro to R for new population of students
+* lab photo shoot with campus photographics department (for web, & other professional usage)  (GF)
+
+
+#### Summer 2019
+
+* 05/14: "Shut up and Write" (Gavin)
+
+#### Spring 2019
 
 * 01/29: Lab meeting: Parameterizing a Bayesian Decision Network (Robert)
 * 02/05: Quantfish woRkshop: Scoping Session [lightning talks] (Megan)
@@ -20,7 +34,6 @@ In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245)
 * 04/30: Lab meeting: Ashley Weston? [GF RW away]
 * 05/07: Lab meeting: End of Semester get-together (Brothers Artisan)
 
-ask C. O'Keefe 
 
 #### 2018
 Now that Clark's Point Creamery (across the street) is open for the season, let's plan on ice cream after the meetings.  
