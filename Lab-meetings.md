@@ -7,13 +7,15 @@ Ideas from 05/07 mtg (and others)
 * mini-presentations from all
 * presentation from Ashleigh on MS work
 * visit to the Auction
-* sf woRkshop (Sean Hardison)
 * quantfish woRkshops: revisit Intro to R for new population of students
 * lab photo shoot with campus photographics department (for web, & other professional usage)  (GF)
-
+* what have you been reading?
 
 #### Summer 2019
 
+* 06/18: Quantfish woRkshop: sf (Sean Hardison)
+
+* 05/21: Structured Decision-Making workshop (Jonathan)
 * 05/14: "Shut up and Write" (Gavin)
 
 #### Spring 2019
