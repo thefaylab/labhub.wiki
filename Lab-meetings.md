@@ -13,10 +13,12 @@ Ideas from 05/07 mtg (and others)
 
 #### Summer 2019
 
-* 06/18: Quantfish woRkshop: sf (Sean Hardison)
-
+* 05/14: "Shut Up and Write" (Gavin)
 * 05/21: Structured Decision-Making workshop (Jonathan)
-* 05/14: "Shut up and Write" (Gavin)
+* 05/28: Brief overview of a research article you have just read
+* 06/04: 
+* 06/11: Ashleigh's MS research (Part 1)
+* 06/18: Quantfish woRkshop: sf (Sean Hardison)
 
 #### Spring 2019
 
