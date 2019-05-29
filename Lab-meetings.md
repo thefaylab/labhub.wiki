@@ -20,6 +20,8 @@ Ideas from 05/07 mtg (and others)
 * 06/11: Ashleigh's MS research (Part 1)
 * 06/18: Quantfish woRkshop: sf (Sean Hardison)
 
+*** Every Thursday at 10 AM in the lab , there will be a "Shut Up and Write" session for those around. We could also use this time to review/edit our peer's writing and provide in person feedback to current writing projects. ***
+
 #### Spring 2019
 
 * 01/29: Lab meeting: Parameterizing a Bayesian Decision Network (Robert)
