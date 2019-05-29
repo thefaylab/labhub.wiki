@@ -16,7 +16,7 @@ Ideas from 05/07 mtg (and others)
 * 05/14: "Shut Up and Write" (Gavin)
 * 05/21: Structured Decision-Making workshop (Jonathan)
 * 05/28: Brief overview of a research article you have just read
-* 06/04: 
+* 06/04: MSE Review Project (Jonathan); other half of meeting?
 * 06/11: Ashleigh's MS research (Part 1)
 * 06/18: Quantfish woRkshop: sf (Sean Hardison)
 
