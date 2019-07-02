@@ -16,10 +16,11 @@ Ideas from 05/07 mtg (and others)
 * 05/14: "Shut Up and Write" (Gavin)
 * 05/21: Structured Decision-Making workshop (Jonathan)
 * 05/28: Brief overview of a research article you have just read
-* 06/04: MSE Review Project (Jonathan); other half of meeting?
+* 06/04: MSE Review Project (Jonathan); EBFM presentation (Amanda)
 * 06/11: Ashleigh's MS research (Part 1)
 * 06/18: Quantfish woRkshop: sf (Sean Hardison)
 * 06/25: "Shut Up and Write" 
+* 07/02: MSE Fluke (Gavin)
 
 *** Every Thursday at 10 AM in the lab , there will be a "Shut Up and Write" session for those around. We could also use this time to review/edit our peer's writing and provide in person feedback to current writing projects. ***
 
