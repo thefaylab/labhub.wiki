@@ -5,11 +5,11 @@ In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245)
 #### brainstorming for summer 2019
 Ideas from 05/07 mtg (and others)
 * mini-presentations from all
-* presentation from Ashleigh on MS work
+* ~presentation from Ashleigh on MS work~
 * visit to the Auction
 * quantfish woRkshops: revisit Intro to R for new population of students
 * lab photo shoot with campus photographics department (for web, & other professional usage)  (GF)
-* what have you been reading?
+* ~what have you been reading?~
 
 #### Summer 2019
 
@@ -21,6 +21,8 @@ Ideas from 05/07 mtg (and others)
 * 06/18: Quantfish woRkshop: sf (Sean Hardison)
 * 06/25: "Shut Up and Write" 
 * 07/02: MSE Fluke (Gavin)
+* 07/09: "Shut Up and Write" (to make up for missed session 7/4)
+* 07/16: Visit to Whaling City Auction
 
 *** Every Thursday at 10 AM in the lab , there will be a "Shut Up and Write" session for those around. We could also use this time to review/edit our peer's writing and provide in person feedback to current writing projects. ***
 
