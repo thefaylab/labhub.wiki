@@ -10,7 +10,9 @@ Ideas from 05/07 mtg (and others)
 * ~what have you been reading?~
 * ~presentation from Ashleigh on MS work~
 * ~visit to the Auction~
-* more field trips? Woods Hole-MBL?
+* more field trips? ~Woods Hole-MBL?~
+* R Workshops: purrr? broom?
+* Birkenbach seminar? 
 
 #### Summer 2019
 
@@ -24,8 +26,13 @@ Ideas from 05/07 mtg (and others)
 * 07/02: MSE Fluke (Gavin)
 * 07/09: "Shut Up and Write" (to make up for missed session 7/4)
 * 07/16: Visit to Whaling City Auction
-* 07/23: ?
+* 07/23: Peterman paper discussion
 * 07/30: ?
+* 08/06: MBL tour + Woods Hole visit
+* 08/13:
+* 08/20:
+* 08/27:
+* 09/03: 
 
 *** Every Thursday at 10 AM in the lab , there will be a "Shut Up and Write" session for those around. We could also use this time to review/edit our peer's writing and provide in person feedback to current writing projects. ***
 
