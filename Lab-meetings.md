@@ -12,7 +12,7 @@ Ideas from 05/07 mtg (and others)
 * ~visit to the Auction~
 * more field trips? ~Woods Hole-MBL?~
 * R Workshops: purrr? broom?
-* Birkenbach seminar? 
+* ~Birkenbach seminar?~ 
 
 #### Summer 2019
 
@@ -29,7 +29,7 @@ Ideas from 05/07 mtg (and others)
 * 07/23: Peterman paper discussion
 * 07/30: ?
 * 08/06: MBL tour + Woods Hole visit
-* 08/13:
+* 08/13: Dr. Anna Birkenbach (U.Delaware) seminar
 * 08/20:
 * 08/27:
 * 09/03: 
