@@ -32,7 +32,7 @@ Ideas from 05/07 mtg (and others)
 * 08/13: Dr. Anna Birkenbach (U.Delaware) seminar
 * 08/20:
 * 08/27: Practice NESFC seminar talk (Robert)
-* 09/03: 
+* 09/03: ICES Practice Talks (Amanda, Jonathan, Ash) - Also Ashleigh's birthday, so beer afterwards?
 
 *** Every Thursday at 10 AM in the lab , there will be a "Shut Up and Write" session for those around. We could also use this time to review/edit our peer's writing and provide in person feedback to current writing projects. ***
 
