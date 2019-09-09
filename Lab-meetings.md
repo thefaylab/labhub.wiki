@@ -14,6 +14,26 @@ Ideas from 05/07 mtg (and others)
 * R Workshops: purrr? broom?
 * ~Birkenbach seminar?~ 
 
+#### Fall 2019
+* 09/03: ICES Practice Talks (Jonathan, Ash) - Also Ashleigh's birthday, so beer afterwards?
+* 09/10: No lab meeting
+* 09/17: ?
+* 09/24: Sofia presentation on white shark ID work + send off before she leaves UMass on Sep. 26th!
+* 10/01: VPS and trajectory analysis to ID fish behaviors (Ash PART 2!)
+* 10/08:
+* 10/15: PICES practice talk (Robert)
+* 10/22: [RW away]
+* 10/29:
+* 11/5: (Also election day)
+* 11/12:
+* 11/19:
+* 12/3:
+* 12/10:
+
+
+
+*** Every Thursday at 1 PM in the lab , there will be a "Shut Up and Write" session for those around. We could also use this time to review/edit our peer's writing and provide in person feedback to current writing projects. ***
+
 #### Summer 2019
 
 * 05/14: "Shut Up and Write" (Gavin)
@@ -32,13 +52,6 @@ Ideas from 05/07 mtg (and others)
 * 08/13: Dr. Anna Birkenbach (U.Delaware) seminar
 * 08/20: Informal "shut up and code"; prep for conferences
 * 08/27: Practice NESFC seminar talk (Robert), ICES practice talk (Amanda)
-* 09/03: ICES Practice Talks (Jonathan, Ash) - Also Ashleigh's birthday, so beer afterwards?
-* 09/10: No lab meeting
-* 09/17: ?
-* 09/24: Sofia presentation on white shark ID work + send off before she leaves UMass on Sep. 26th!
-* 10/01: VPS and trajectory analysis to ID fish behaviors (Ash PART 2!)
-
-*** Every Thursday at 1 PM in the lab , there will be a "Shut Up and Write" session for those around. We could also use this time to review/edit our peer's writing and provide in person feedback to current writing projects. ***
 
 #### Spring 2019
 
