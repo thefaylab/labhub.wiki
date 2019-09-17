@@ -20,15 +20,15 @@ Ideas from 05/07 mtg (and others)
 * 09/17: ?
 * 09/24: Sofia presentation on white shark ID work + send off before she leaves UMass on Sep. 26th!
 * 10/01: VPS and trajectory analysis to ID fish behaviors (Ash PART 2!)
-* 10/08:
+* 10/08: Quantitative Fisheries Workshop
 * 10/15: PICES practice talk (Robert)
 * 10/22: [RW away]
-* 10/29:
+* 10/29: Quantitative Fisheries Workshop
 * 11/5: (Also election day)
 * 11/12:
-* 11/19:
+* 11/19: Quantitative Fisheries Workshop
 * 12/3:
-* 12/10:
+* 12/10: Quantitative Fisheries Workshop
 
 
 
