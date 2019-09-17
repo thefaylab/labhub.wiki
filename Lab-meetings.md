@@ -27,6 +27,7 @@ Ideas from 05/07 mtg (and others)
 * 11/5: (Also election day)
 * 11/12:
 * 11/19: Quantitative Fisheries Workshop
+* 11/26: Practice talk (Tammy)
 * 12/3:
 * 12/10: Quantitative Fisheries Workshop
 
