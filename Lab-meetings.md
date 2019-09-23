@@ -17,7 +17,7 @@ Ideas from 05/07 mtg (and others)
 #### Fall 2019
 * 09/03: ICES Practice Talks (Jonathan, Ash) - Also Ashleigh's birthday, so beer afterwards?
 * 09/10: No lab meeting
-* 09/17: ?
+* 09/17: Semester catch-up and planning
 * 09/24: Sofia presentation on white shark ID work + send off before she leaves UMass on Sep. 26th!
 * 10/01: VPS and trajectory analysis to ID fish behaviors (Ash PART 2!)
 * 10/08: Quantitative Fisheries Workshop
