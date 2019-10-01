@@ -26,8 +26,8 @@ Ideas from 05/07 mtg (and others)
 * 10/29: Quantitative Fisheries Workshop - Robert Boenish, data-poor swimming crab bioeconomics
 * 11/5: (Also election day)
 * 11/12:
-* 11/19: Quantitative Fisheries Workshop
-* 11/26: Practice talk (Tammy)
+* 11/19: Practice talk (Tammy)
+* 11/26: Quantitative Fisheries Workshop - Sam Truesdell
 * 12/3:
 * 12/10: Quantitative Fisheries Workshop - Brooke Wright, white hake stock assessment
 
