@@ -22,7 +22,7 @@ Ideas from 05/07 mtg (and others)
 * 10/01: VPS and trajectory analysis to ID fish behaviors (Ash PART 2!)
 * 10/08: Quantitative Fisheries Workshop
 * 10/15: PICES practice talk (Robert)
-* 10/22: [RW away]
+* 10/22: QFW - Jack Finn - R package text2vec, cool applications [RW away]
 * 10/29: Quantitative Fisheries Workshop - Robert Boenish, data-poor swimming crab bioeconomics
 * 11/5: (Also election day)
 * 11/12:
