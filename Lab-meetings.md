@@ -20,11 +20,11 @@ Ideas from 05/07 mtg (and others)
 * 09/17: Semester catch-up and planning
 * 09/24: Sofia presentation on white shark ID work + send off before she leaves UMass on Sep. 26th!
 * 10/01: VPS and trajectory analysis to ID fish behaviors (Ash PART 2!)
-* 10/08: ??
+* 10/08: Hobday et al. 2019. Ethical considerations and unanticipated consequences associated with ecological forecasting for marine resources. https://academic.oup.com/icesjms/article/76/5/1244/5303214
 * 10/15: PICES practice talk (Robert)
 * 10/22: QFW - Jack Finn - R package text2vec, cool applications [RW away]
 * 10/29: Quantitative Fisheries Workshop - Robert Boenish, data-poor swimming crab bioeconomics
-* 11/5: (Also election day)
+* 11/5: IPCC Special Report on the Ocean and Cryosphere, Ch 5, Sections 5.1, 5.2, 5.4, 5.6, & 5.7 (Also election day)
 * 11/12:
 * 11/19: Practice talk (Tammy)
 * 11/26: Quantitative Fisheries Workshop - Sam Truesdell
