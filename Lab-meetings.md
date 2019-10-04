@@ -28,7 +28,7 @@ Ideas from 05/07 mtg (and others)
 * 11/12:
 * 11/19: Practice talk (Tammy)
 * 11/26: Quantitative Fisheries Workshop - Sam Truesdell
-* 12/3:
+* 12/3: SciComm class is giving the Science Cafe in NB at 6PM, should this be prep for that or encourage all to attend?
 * 12/10: Quantitative Fisheries Workshop - Brooke Wright, white hake stock assessment
 
 
