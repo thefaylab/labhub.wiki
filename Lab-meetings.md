@@ -25,7 +25,7 @@ Ideas from 05/07 mtg (and others)
 * 10/22: QFW - Jack Finn - R package text2vec, cool applications [RW away]
 * 10/29: Quantitative Fisheries Workshop - Robert Boenish, data-poor swimming crab bioeconomics
 * 11/5: IPCC Special Report on the Ocean and Cryosphere, Ch 5, Sections 5.1, 5.2, 5.4, 5.6, & 5.7 (Also election day)
-* 11/12:
+* 11/12: Tidy Tuesday - Explore my data (Jonathan)
 * 11/19: Practice talk (Tammy)
 * 11/26: Quantitative Fisheries Workshop - Sam Truesdell
 * 12/3: SciComm class is giving the Science Cafe in NB at 6PM, should this be prep for that or encourage all to attend?
