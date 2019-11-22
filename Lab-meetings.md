@@ -26,12 +26,13 @@ Ideas from 05/07 mtg (and others)
 * 10/29: Quantitative Fisheries Workshop - Robert Boenish, data-poor swimming crab bioeconomics
 * 11/5: IPCC Special Report on the Ocean and Cryosphere, Ch 5, Sections 5.1, 5.2, 5.4, 5.6, & 5.7 (Also election day)
 * 11/12: Tidy Tuesday - Explore my data (Jonathan)
-* 11/19: Practice talk (Tammy)
+* 11/19: Shut up and Write!
 * 11/26: Quantitative Fisheries Workshop - Sam Truesdell
-* 12/3: ?
-* 12/10: Quantitative Fisheries Workshop - ?
+* 12/3:  Paper discussion (Best and Punt. 2019. Fisheries Research) - GF lead 
+* 12/10: Paper discussion (TBD) - AN lead
 
-
+Spring 2020! Welcome to the new decade
+* 2/25: Dr. Julia Stewart-Lowndes Seminar
 
 *** Every Thursday at 1 PM in the lab , there will be a "Shut Up and Write" session for those around. We could also use this time to review/edit our peer's writing and provide in person feedback to current writing projects. ***
 
