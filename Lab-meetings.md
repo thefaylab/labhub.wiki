@@ -13,7 +13,6 @@ Spring 2020! Welcome to the new decade
 * 03/10:
 * 03/17: Practice Talk - Ashleigh (CAPAM)
 * 03/24:
-(March 30th - IMS Symposium at SMAST)
 * 03/31:
 * 04/07:
 * 04/14:
