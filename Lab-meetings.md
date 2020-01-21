@@ -2,6 +2,25 @@
 
 In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245)  
 
+Spring 2020! Welcome to the new decade
+* 01/21: Planning semester meeting
+* 01/28: Shut up and write! 
+* 02/04:
+* 02/11:
+* 02/18:
+* 02/25: Dr. Julia Stewart-Lowndes Seminar
+* 03/03:
+* 03/10:
+* 03/17: Practice Talk - Ashleigh (CAPAM)
+* 03/24:
+(March 30th - IMS Symposium at SMAST)
+* 03/31:
+* 04/07:
+* 04/14:
+* 04/21:
+* 04/28:
+* 05/05:
+
 #### brainstorming for summer 2019
 Ideas from 05/07 mtg (and others)
 * mini-presentations from all
@@ -30,9 +49,6 @@ Ideas from 05/07 mtg (and others)
 * 11/26: Quantitative Fisheries Workshop - Sam Truesdell
 * 12/3:  Paper discussion (Best and Punt. 2019. Fisheries Research) - GF lead 
 * 12/10: Paper discussion (TBD) - AN lead
-
-Spring 2020! Welcome to the new decade
-* 2/25: Dr. Julia Stewart-Lowndes Seminar
 
 *** Every Thursday at 1 PM in the lab , there will be a "Shut Up and Write" session for those around. We could also use this time to review/edit our peer's writing and provide in person feedback to current writing projects. ***
 
