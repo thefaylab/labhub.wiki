@@ -6,8 +6,8 @@ Spring 2020! Welcome to the new decade
 * 01/21: Planning semester meeting
 * 01/28: Shut up and write! [GF away]
 * 02/04: [JC away]
-* 02/11:
-* 02/18: Practice Talk - Amanda (Proposal defense)
+* 02/11: [RW away]
+* 02/18: [RW away] Practice Talk - Amanda (Proposal defense)
 * 02/25: Dr. Julia Stewart-Lowndes Seminar [JC away]
 * 03/03:
 * 03/10: SPRING BREAK
