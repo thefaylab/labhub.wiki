@@ -7,7 +7,7 @@ Spring 2020! Welcome to the new decade
 * 01/28: Shut up and write! 
 * 02/04:
 * 02/11:
-* 02/18:
+* 02/18: Practice Talk - Amanda (Proposal defense)
 * 02/25: Dr. Julia Stewart-Lowndes Seminar
 * 03/03:
 * 03/10:
