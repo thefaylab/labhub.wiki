@@ -4,19 +4,19 @@ In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245)
 
 Spring 2020! Welcome to the new decade
 * 01/21: Planning semester meeting
-* 01/28: Shut up and write! 
+* 01/28: Shut up and write! [GF away]
 * 02/04:
 * 02/11:
 * 02/18: Practice Talk - Amanda (Proposal defense)
 * 02/25: Dr. Julia Stewart-Lowndes Seminar
 * 03/03:
-* 03/10:
-* 03/17: Practice Talk - Ashleigh (CAPAM)
-* 03/24:
+* 03/10: SPRING BREAK
+* 03/17: Practice Talk - Ashleigh (CAPAM) [GF & RW @ WGNARS]
+* 03/24: [GF & AN away]
 * 03/31:
-* 04/07:
+* 04/07: quantfish woRkshop - purrr (GF)
 * 04/14:
-* 04/21:
+* 04/21: [GF away]
 * 04/28:
 * 05/05:
 
