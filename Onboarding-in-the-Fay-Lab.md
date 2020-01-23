@@ -40,7 +40,7 @@ Mike Marino: Assistant Dean, is very helpful with obtaining IT and building acce
 
 * [Lab publications](http://www.smast.umassd.edu/lab_fay/?page_id=15)
 
-* Professional development materials
+* Professional development materials: [Jobs,Grants, & Degrees](https://github.com/thefaylab/labhub/wiki/Job,-Funding,-and-Degree-Resources)
 
 * Outreach opportunities 
 
