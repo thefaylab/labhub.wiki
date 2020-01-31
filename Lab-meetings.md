@@ -9,7 +9,7 @@ Spring 2020! Welcome to the new decade
 * 02/11: Report on white shark photo ID - Sami [RW away]
 * 02/18: [RW away] Practice Talk - Amanda (Proposal defense)
 * 02/25: Dr. Julia Stewart-Lowndes Seminar [JC away]
-* 03/03:
+* 03/03: Climate Adaptation Toolkit - Tammy
 * 03/10: SPRING BREAK
 * 03/17: Practice Talk - Ashleigh (CAPAM) [GF & RW @ WGNARS]
 * 03/24: IMS practice talks (RW AH)[GF & AN away]
