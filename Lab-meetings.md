@@ -15,7 +15,7 @@ Spring 2020! Welcome to the new decade
 * 03/24: IMS practice talks (RW AH)[GF & AN away]
 * 03/31:
 * 04/07: quantfish woRkshop - purrr (GF)
-* 04/14: 
+* 04/14: Data-limited assessment demonstration (Robert)
 * 04/21: Amanda [GF away]
 * 04/28: Shiny - Ashleigh
 * 05/05:
