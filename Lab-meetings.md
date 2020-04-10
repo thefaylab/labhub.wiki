@@ -15,9 +15,9 @@ Spring 2020! Welcome to the new decade
 * 03/24: IMS practice talks (RW AH)[GF & AN away]
 * 03/31:
 * 04/07: quantfish woRkshop - purrr (GF)
-* 04/14: Data-limited assessment demonstration (Robert)
-* 04/21: Amanda [GF away]
-* 04/28: Shiny - Ashleigh
+* 04/14: Revisiting lab COC and philosophy, Lab Google Drive organization
+* 04/21: Paper Discussion (Identifying spawner biomass per‐recruit reference points from life‐history parameters) - Robert
+* 04/28: Gray Meat Shiny app - Ashleigh
 * 05/05:
 
 #### brainstorming for summer 2019
