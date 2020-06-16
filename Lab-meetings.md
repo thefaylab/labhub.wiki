@@ -16,8 +16,7 @@ Summer 2020
 * 08/04: GF + group -> ggplot theme
 * 08/11: BC ->
 * 08/18: GF -> Index based methods
-* 08/25: BC ->
-
+* 08/25: BC (if needed) but AH will lead how to make an R package
 
 Spring 2020! Welcome to the new decade
 * 01/21: Planning semester meeting
