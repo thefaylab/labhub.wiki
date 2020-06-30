@@ -8,9 +8,9 @@ Summer 2020
 * 06/09: Meghan Hall's talk on customizing your own theme in ggplot2, create theme_faylab()
 * 06/16: BC -> Chapter 2
 * 06/23: RW -> workshop on qualitative models using Elton’s Bear Island food web
-* 06/30: BC -> Chapters 3 and 4
+* 06/30: BC -> Chapters 3 and 4 (RW leads)
 * 07/07: AN -> Quantfish woRkshop? - Network analysis tools for the beginner
-* 07/14: BC -> 
+* 07/14: BC -> Chapters 5 & 6 (AH leads)
 * 07/21: Tammy - SBNMS Condition Report Summary
 * 07/28: BC ->
 * 08/04: GF + group -> ggplot theme
