@@ -12,7 +12,7 @@ Summer 2020
 * 07/07: AN -> Quantfish woRkshop? - Network analysis tools for the beginner
 * 07/14: BC -> Chapters 5 & 6 (AH leads)
 * 07/21: Tammy - SBNMS Condition Report Summary
-* 07/28: BC ->
+* 07/28: BC -> Chapters 7 & 8 (JC leads)
 * 08/04: GF + group -> ggplot theme
 * 08/11: BC ->
 * 08/18: GF -> Index based methods
