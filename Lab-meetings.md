@@ -14,7 +14,7 @@ Summer 2020
 * 07/21: Tammy - SBNMS Condition Report Summary
 * 07/28: BC -> Chapters 7 & 8 (JC leads)
 * 08/04: GF + group -> ggplot theme
-* 08/11: BC -> Chapters 9, 10 & afterward (AN leads)
+* 08/11: BC -> Chapters 9, 10 & afterword (AN leads)
 * 08/18: GF -> Index based methods
 * 08/25: AH -> How to make an R package!
 
