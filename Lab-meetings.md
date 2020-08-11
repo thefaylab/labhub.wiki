@@ -4,8 +4,8 @@ In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245)
  
 Summer 2020
 * 05/26: JC presentation on SDM for Brook Floaters
-* 06/02: Book Club (BC) -> Read Intro and Chapter 1 (first 30 pages)
-* 06/09: Meghan Hall's talk on customizing your own theme in ggplot2, create theme_faylab()
+* 06/02: Book Club (BC) -> Read Intro and Chapter 1 (first 30 pages) of Serengeti Rules
+* 06/09: Anti-racism discussion
 * 06/16: BC -> Chapter 2
 * 06/23: RW -> workshop on qualitative models using Elton’s Bear Island food web
 * 06/30: BC -> Chapters 3 and 4 (RW leads)
@@ -13,16 +13,16 @@ Summer 2020
 * 07/14: BC -> Chapters 5 & 6 (AH leads)
 * 07/21: Tammy - SBNMS Condition Report Summary
 * 07/28: BC -> Chapters 7 & 8 (JC leads)
-* 08/04: GF + group -> ggplot theme
+* 08/04: TidyTuesday #rstats session
 * 08/11: BC -> Chapters 9, 10 & afterword (AN leads)
-* 08/18: GF -> Index based methods
+* 08/18: GF -> Index based methods working group
 * 08/25: AH -> How to make an R package!
 
 Spring 2020! Welcome to the new decade
 * 01/21: Planning semester meeting
 * 01/28: Shut up and write! [GF away]
 * 02/04: What have you been reading? [JC away]
-* 02/11: Report on white shark photo ID - Sami [RW away]
+* 02/11: Report on white shark photo ID - Sammi [RW away]
 * 02/18: [RW away] Practice Talk - Amanda (Proposal defense)
 * 02/25: Dr. Julia Stewart-Lowndes Seminar [JC away]
 * 03/03: Climate Adaptation Toolkit - Tammy
