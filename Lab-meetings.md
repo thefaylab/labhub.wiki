@@ -3,13 +3,14 @@
 In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245) 
  
 Summer 2020
+* 05/19: Debugging strategies, discuss Jenny Bryan #rstudio::conf2020 talk, reprex demo
 * 05/26: JC presentation on SDM for Brook Floaters
 * 06/02: Book Club (BC) -> Read Intro and Chapter 1 (first 30 pages) of Serengeti Rules
 * 06/09: Anti-racism reading response & discussion
 * 06/16: BC -> Chapter 2
 * 06/23: RW -> workshop on qualitative models using Elton’s Bear Island food web
 * 06/30: BC -> Chapters 3 and 4 (RW leads)
-* 07/07: AN -> Quantfish woRkshop? - Network analysis tools for the beginner
+* 07/07: AN -> Quantfish woRkshop - Network analysis tools for the beginner
 * 07/14: BC -> Chapters 5 & 6 (AH leads)
 * 07/21: Tammy - SBNMS Condition Report Summary
 * 07/28: BC -> Chapters 7 & 8 (JC leads)
@@ -25,16 +26,16 @@ Spring 2020! Welcome to the new decade
 * 02/11: Report on white shark photo ID - Sammi [RW away]
 * 02/18: [RW away] Practice Talk - Amanda (Proposal defense)
 * 02/25: Dr. Julia Stewart-Lowndes Seminar [JC away]
-* 03/03: Climate Adaptation Toolkit - Tammy
+* 03/03: Climate Adaptation Toolkit - Tammy, Openscapes debrief
 * 03/10: SPRING BREAK
-* 03/17: Practice Talk - Ashleigh (CAPAM) [GF & RW @ WGNARS]
-* 03/24: IMS practice talks (RW AH)[GF & AN away]
-* 03/31:
+* 03/17: Discussion of Wilson et al. 2017 & draft Lab Culture
+* 03/24: Data organization & workflow management day
+* 03/31: TidyTuesday #rstats session 
 * 04/07: quantfish woRkshop - purrr (GF)
-* 04/14: Revisiting lab COC and philosophy, Lab Google Drive organization
+* 04/14: Revisit lab COC and philosophy, Lab Google Drive organization
 * 04/21: Paper Discussion (Identifying spawner biomass per‐recruit reference points from life‐history parameters) - Robert
 * 04/28: Gray Meat Shiny app - Ashleigh
-* 05/05:
+* 05/05: CV Workshop
 
 #### brainstorming for summer 2019
 Ideas from 05/07 mtg (and others)
