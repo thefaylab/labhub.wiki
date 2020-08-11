@@ -5,7 +5,7 @@ In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245)
 Summer 2020
 * 05/26: JC presentation on SDM for Brook Floaters
 * 06/02: Book Club (BC) -> Read Intro and Chapter 1 (first 30 pages) of Serengeti Rules
-* 06/09: Anti-racism discussion
+* 06/09: Anti-racism reading response & discussion
 * 06/16: BC -> Chapter 2
 * 06/23: RW -> workshop on qualitative models using Elton’s Bear Island food web
 * 06/30: BC -> Chapters 3 and 4 (RW leads)
