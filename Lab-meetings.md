@@ -1,7 +1,26 @@
 ### Fay lab meeting schedule
 
-In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245) 
+In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245) but are being held remotely for now.
  
+Fall 2020
+* 09/01: AH -> How to make an R package + fall semester planning
+* 09/08:
+* 09/15: Joint UW Hilborn lab meeting - Dan Ovando: Bayesian (mis)interpretation of results and causal inference
+* 09/22:
+* 09/29:
+* 10/06:
+* 10/13:
+* 10/20:
+* 10/27:
+* 11/03:
+* 11/10:
+* 11/17:
+* 11/24:
+* 12/01:
+* 12/08:
+* 12/15:
+* 12/22:
+
 Summer 2020
 * 05/19: Debugging strategies, discuss Jenny Bryan #rstudio::conf2020 talk, reprex demo
 * 05/26: JC presentation on SDM for Brook Floaters
@@ -10,14 +29,14 @@ Summer 2020
 * 06/16: BC -> Chapter 2
 * 06/23: RW -> workshop on qualitative models using Elton’s Bear Island food web
 * 06/30: BC -> Chapters 3 and 4 (RW leads)
-* 07/07: AN -> Quantfish woRkshop - Network analysis tools for the beginner
+* 07/07: AN -> Summer updates, intro to Bookdown
 * 07/14: BC -> Chapters 5 & 6 (AH leads)
 * 07/21: Tammy - SBNMS Condition Report Summary
 * 07/28: BC -> Chapters 7 & 8 (JC leads)
 * 08/04: TidyTuesday #rstats session
 * 08/11: BC -> Chapters 9, 10 & afterword (AN leads)
 * 08/18: GF -> Index based methods working group
-* 08/25: AH -> How to make an R package!
+* 08/25: David Coe Proposal Defense (UMass Lowell) - supporting our fellow IMS students!
 
 Spring 2020! Welcome to the new decade
 * 01/21: Planning semester meeting
