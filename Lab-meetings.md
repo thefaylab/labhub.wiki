@@ -6,7 +6,7 @@ Fall 2020
 * 09/01: AH -> How to make an R package + fall semester planning
 * 09/08: [GF away at SSC]
 * 09/15: Joint UW Hilborn lab meeting - Dan Ovando: Bayesian (mis)interpretation of results and causal inference
-* 09/22:
+* 09/22: Quantfish woRkshop <- Mackenzie Mazur, GMRI: groundfish shiny app
 * 09/29:
 * 10/06: [GF away at SSC]
 * 10/13:
