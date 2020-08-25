@@ -7,7 +7,7 @@ Fall 2020
 * 09/08: [GF away at SSC]
 * 09/15: Joint UW Hilborn lab meeting - Dan Ovando: Bayesian (mis)interpretation of results and causal inference
 * 09/22: Quantfish woRkshop <- Mackenzie Mazur, GMRI: groundfish shiny app
-* 09/29:
+* 09/29: Turkeyside: How to Word better, & other writing software (GF lead)
 * 10/06: [GF away at SSC]
 * 10/13:
 * 10/20:
