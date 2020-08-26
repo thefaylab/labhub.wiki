@@ -6,14 +6,14 @@ Fall 2020
 * 09/01: AH -> How to make an R package + fall semester planning
 * 09/08: [GF away at SSC]
 * 09/15: Joint UW Hilborn lab meeting - Dan Ovando: Bayesian (mis)interpretation of results and causal inference
-* 09/22: Quantfish woRkshop <- Mackenzie Mazur, GMRI: groundfish shiny app
-* 09/29: Turkeyside: How to Word better, & other writing software (GF lead)
-* 10/06: [GF away at SSC]
-* 10/13:
+* 09/22: **Quantfish woRkshop** <- Mackenzie Mazur, GMRI: groundfish shiny app
+* 09/29: GF -> Turkeyside: How to Word better, & other writing software (GF lead)
+* 10/06: AN -> Authorship on scientific papers discussion [GF away at SSC]
+* 10/13: 
 * 10/20:
 * 10/27:
 * 11/03:
-* 11/10:
+* 11/10: **Quantfish woRkshop** <- Brian Stock, NOAA: Stock assessments with random effects and environmental covariates (in TMB with WHAM)
 * 11/17: [GF away at IBMWG]
 * 11/24:
 * 12/01:
