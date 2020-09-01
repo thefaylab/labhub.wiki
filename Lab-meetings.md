@@ -9,7 +9,7 @@ Fall 2020
 * 09/22: **Quantfish woRkshop** <- Mackenzie Mazur, GMRI: groundfish shiny app
 * 09/29: GF -> Turkeyside: How to Word better, & other writing software (GF lead)
 * 10/06: AN -> Authorship on scientific papers discussion [GF away at SSC]
-* 10/13: 
+* 10/13: LM -> Sand lance morphometrics (you have to pretend to be impressed cause it's also my birthday)
 * 10/20:
 * 10/27:
 * 11/03: No Meeting, Election Day
