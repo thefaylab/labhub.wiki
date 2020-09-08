@@ -15,9 +15,9 @@ Fall 2020
 * 11/03: No Meeting, Election Day
 * 11/10: **Quantfish woRkshop** <- Brian Stock, NOAA: Stock assessments with random effects and environmental covariates (in TMB with WHAM)
 * 11/17: [GF away at IBMWG]
-* 11/24:
+* 11/24: **Quantfish woRkshop** <- Brooke Wright, Illex spatiotemporal modeling
 * 12/01:
-* 12/08:
+* 12/08: **Quantfish woRkshop** <- 
 * 12/15:
 * 12/22:
 
