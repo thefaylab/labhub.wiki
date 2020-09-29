@@ -10,7 +10,7 @@ Fall 2020
 * 09/29: GF -> Turkeyside: How to Word better, & other writing software (GF lead), TB presentation (2pm)
 * 10/06: RARGOM practice talks [GF away at SSC/Council]
 * 10/13: LM -> Sand lance morphometrics (also my birthday)
-* 10/20: 
+* 10/20: Main event: TBD .... AN (JC + TS) - Turkeyside chat about Congressional meeting for the MSA
 * 10/27:
 * 11/03: No Meeting, Election Day
 * 11/10: **Quantfish woRkshop** <- Brian Stock, NOAA: Stock assessments with random effects and environmental covariates (in TMB with WHAM)
