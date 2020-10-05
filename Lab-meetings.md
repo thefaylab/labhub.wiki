@@ -16,7 +16,7 @@ Fall 2020
 * 11/10: **Quantfish woRkshop** <- Brian Stock, NOAA: Stock assessments with random effects and environmental covariates (in TMB with WHAM)
 * 11/17: [GF away at IBMWG]
 * 11/24: **Quantfish woRkshop** <- Brooke Lowman, NOAA NEFSC: Illex spatiotemporal modeling
-* 12/01:
+* 12/01: AH lead literature discussion, paper TBD
 * 12/08: **Quantfish woRkshop** <- Megsie Siple, UCSB: Marine mammal bycatch Shiny app development
 * 12/15:
 * 12/22:
