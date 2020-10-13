@@ -10,7 +10,7 @@ Fall 2020
 * 09/29: GF -> Turkeyside: How to Word better, & other writing software (GF lead), TB presentation (2pm)
 * 10/06: RARGOM practice talks [GF away at SSC/Council]
 * 10/13: LM -> Sand lance morphometrics (also my birthday)
-* 10/20: Main event: TBD .... AN (JC + TS) - Turkeyside chat about Congressional meeting for the MSA
+* 10/20: Main event: **TBD ....** AN (JC + TS) - Turkeyside chat about Congressional meeting for the MSA
 * 10/27: AN lead paper discussion, paper TBD
 * 11/03: No Meeting, Election Day
 * 11/10: **Quantfish woRkshop** <- Brian Stock, NOAA: Stock assessments with random effects and environmental covariates (in TMB with WHAM)
@@ -19,7 +19,7 @@ Fall 2020
 * 12/01: AH lead literature discussion, paper TBD
 * 12/08: **Quantfish woRkshop** <- Megsie Siple, UCSB: Marine mammal bycatch Shiny app development
 * 12/15:
-* 12/22:
+* 12/22: End of Semester Virtual Party!
 
 Summer 2020
 * 05/19: Debugging strategies, discuss Jenny Bryan #rstudio::conf2020 talk, reprex demo
