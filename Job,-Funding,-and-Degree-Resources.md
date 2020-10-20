@@ -2,13 +2,14 @@
 
 ![]()
 Jobs and MS/PhD positions
-1. [American Fisheries Society Board](https://www.umassd.edu/) 
+1. [American Fisheries Society Board](https://fisheries.org/) 
 2. [Texas A&M Board](https://wfscjobs.tamu.edu/job-board/)
 3. [Society for Conservation Biology](https://careers.conbio.org/) - Some overlap with Texas A&M Board
 4. [Ecological Society of America](https://www.esacareercenter.org/jobs/)
 5. [ChronicleVitae](https://chroniclevitae.com/job_search/new) - Academic positions, hard to filter to fisheries only
 6. [Science Careers](https://jobs.sciencecareers.org/) - Academic positions, also hard to filter
 7. [Association of Zoos and Aquariums](https://www.aza.org/jobs)
+8. [ECOLOG-L](https://halllab.asu.edu/how-to-join-the-ecolog-job-board/) - now curated by the ESA, but this listserv is separate from their job board. Very comprehensive.  
 
 New England State Agencies
 1. [Maine Natural Resource Service Center](https://www.maine.gov/nrsc/jobs/index.shtml)
