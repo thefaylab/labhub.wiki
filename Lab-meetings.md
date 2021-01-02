@@ -2,6 +2,27 @@
 
 In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245) but are being held remotely for now.
  
+Spring 2021
+* 01/12:
+* 01/19:
+* 01/26:
+* 02/02:
+* 02/09:
+* 02/16:
+* 02/23:
+* 03/02:
+* 03/09: NO MEETING - SPRING BREAK
+* 03/16:
+* 03/23:
+* 03/30:
+* 04/06:
+* 04/13:
+* 04/20:
+* 04/27:
+* 05/04:
+* 05/11: End of semester 
+
+
 Fall 2020
 * 09/01: AH -> How to make an R package + fall semester planning
 * 09/08: AN -> Authorship on scientific papers discussion [GF away at SSC]
@@ -18,8 +39,8 @@ Fall 2020
 * 11/24: **Quantfish woRkshop** <- Brooke Lowman, NOAA NEFSC: Illex spatiotemporal modeling
 * 12/01: AH lead literature discussion, paper TBD
 * 12/08: **Quantfish woRkshop** <- Megsie Siple, UCSB: Marine mammal bycatch Shiny app development
-* 12/15:
-* 12/22: End of Semester Virtual Party!
+* 12/15: RW lead paper discussion, Free et al. 2019
+* 12/22: End of Semester Virtual Party! (3pm)
 
 Summer 2020
 * 05/19: Debugging strategies, discuss Jenny Bryan #rstudio::conf2020 talk, reprex demo
