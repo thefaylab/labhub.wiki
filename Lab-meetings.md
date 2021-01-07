@@ -12,7 +12,7 @@ Spring 2021
 * 02/23:
 * 03/02:
 * 03/09: NO MEETING - SPRING BREAK
-* 03/16:
+* 03/16: Quantfish workshop: Bia Dias
 * 03/23:
 * 03/30:
 * 04/06:
