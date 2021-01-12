@@ -3,7 +3,6 @@
 In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245) but are being held remotely for now.
  
 Spring 2021
-* 01/12:
 * 01/19:
 * 01/26:
 * 02/02:
@@ -12,10 +11,10 @@ Spring 2021
 * 02/23:
 * 03/02:
 * 03/09: NO MEETING - SPRING BREAK
-* 03/16: Quantfish workshop: Bia Dias
+* 03/16: **Quantfish workshop: Dr. Bia Dias - TBD**
 * 03/23:
 * 03/30:
-* 04/06:
+* 04/06: **Quantfish workshop: Dr. Conor Mcmanus - Introduction to Lobster Stock Assessments**
 * 04/13:
 * 04/20:
 * 04/27:
