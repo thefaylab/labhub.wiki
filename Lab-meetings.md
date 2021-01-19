@@ -3,7 +3,7 @@
 In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245) but are being held remotely for now.
  
 Spring 2021
-* 01/19:
+* 01/19: Spring semester planning
 * 01/26:
 * 02/02:
 * 02/09:
@@ -16,8 +16,8 @@ Spring 2021
 * 03/30:
 * 04/06: **Quantfish workshop: Dr. Conor Mcmanus - Introduction to Lobster Stock Assessments**
 * 04/13:
-* 04/20:
-* 04/27:
+* 04/20: **Quantfish workshop: Dr. Dan Linden - Bycatch estimation in commercial fisheries**
+* 04/27: **Quantfish workshop: Dr. LaTreese Denson- Spatiotemporal models using environmental variables**
 * 05/04:
 * 05/11: End of semester 
 
