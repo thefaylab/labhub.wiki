@@ -18,7 +18,7 @@ Spring 2021
 * 04/13: Spring slide updates
 * 04/20: **Quantfish workshop: Dr. Dan Linden - Bycatch estimation in commercial fisheries**
 * 04/27: **Quantfish workshop: Dr. LaTreese Denson- Spatiotemporal models using environmental variables**
-* 05/04:
+* 05/04: **Quantfish workshop: Dr. Hem Nalini Morzaria-Luna - TBD**
 * 05/11: End of semester 
 
 
