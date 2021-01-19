@@ -13,9 +13,9 @@ Spring 2021
 * 03/09: NO MEETING - SPRING BREAK
 * 03/16: **Quantfish workshop: Dr. Bia Dias - TBD**
 * 03/23: IMS practice talks (may do these during Shut Up and Write on 3/22 so folks have more than 1 day to change things)
-* 03/30: Chalk talk spring research update - everyone spends 10 mins discussing a part of their research
+* 03/30: Chalk talks
 * 04/06: **Quantfish workshop: Dr. Conor Mcmanus - Introduction to Lobster Stock Assessments**
-* 04/13:
+* 04/13: Spring slide updates
 * 04/20: **Quantfish workshop: Dr. Dan Linden - Bycatch estimation in commercial fisheries**
 * 04/27: **Quantfish workshop: Dr. LaTreese Denson- Spatiotemporal models using environmental variables**
 * 05/04:
