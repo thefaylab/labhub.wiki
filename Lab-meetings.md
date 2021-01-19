@@ -8,7 +8,7 @@ Spring 2021
 * 02/02: AN + JC to lead discussion on peer review 
 * 02/09: Robert Practice Talk
 * 02/16: Paper discussion - AH to lead paper TBD (may switch with Robert's practice talk)
-* 02/23:
+* 02/23: Green New Deal discussion - LM lead
 * 03/02: 
 * 03/09: NO MEETING - SPRING BREAK
 * 03/16: **Quantfish workshop: Dr. Bia Dias - TBD**
