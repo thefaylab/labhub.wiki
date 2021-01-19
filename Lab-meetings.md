@@ -5,7 +5,7 @@ In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245) bu
 Spring 2021
 * 01/19: Spring semester planning
 * 01/26: Revisit Pathways - GF lead
-* 02/02: 
+* 02/02: AN + JC to lead discussion on peer review 
 * 02/09: Robert Practice Talk
 * 02/16: Paper discussion - AH to lead paper TBD (may switch with Robert's practice talk)
 * 02/23:
