@@ -4,7 +4,7 @@ In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245) bu
  
 Spring 2021
 * 01/19: Spring semester planning
-* 01/26:
+* 01/26: Revisit Pathways - GF lead
 * 02/02:
 * 02/09:
 * 02/16:
@@ -12,8 +12,8 @@ Spring 2021
 * 03/02:
 * 03/09: NO MEETING - SPRING BREAK
 * 03/16: **Quantfish workshop: Dr. Bia Dias - TBD**
-* 03/23:
-* 03/30:
+* 03/23: IMS practice talks (may do these during Shut Up and Write on 3/22 so folks have more than 1 day to change things)
+* 03/30: Chalk talk spring research update - everyone spends 10 mins discussing a part of their research
 * 04/06: **Quantfish workshop: Dr. Conor Mcmanus - Introduction to Lobster Stock Assessments**
 * 04/13:
 * 04/20: **Quantfish workshop: Dr. Dan Linden - Bycatch estimation in commercial fisheries**
