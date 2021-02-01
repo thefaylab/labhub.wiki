@@ -6,9 +6,9 @@ Spring 2021
 * 01/19: Spring semester planning
 * 01/26: Revisit Pathways - GF lead
 * 02/02: AN + JC to lead discussion on peer review 
-* 02/09: Robert Practice Talk
-* 02/16: Paper discussion - AH to lead paper TBD (may switch with Robert's practice talk)
-* 02/23: Green New Deal discussion - LM lead
+* 02/09: Green New Deal discussion - LM lead
+* 02/16: Paper discussion - AH to lead paper TBD
+* 02/23: RW Practice Defense Presentation
 * 03/02: Project Management discussion - JC (Trello), AN (Jira), and AH (GitHub)
 * 03/09: NO MEETING - SPRING BREAK
 * 03/16: **Quantfish workshop: Dr. Bia Dias - TBD**
