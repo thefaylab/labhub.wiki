@@ -8,7 +8,7 @@ Spring 2021
 * 02/02: AN + JC to lead discussion on peer review 
 * 02/09: Green New Deal discussion - LM lead
 * 02/16: Paper discussion - AH to lead paper (Sumby et al. 2021, Mar Pol)
-* 02/23: RW Practice Defense Presentation
+* 02/23: Group Peer Review
 * 03/02: Project Management discussion - JC (Trello), AN (Jira), and AH (GitHub)
 * 03/09: NO MEETING - SPRING BREAK
 * 03/16: **Quantfish workshop: Dr. Bia Dias - TBD**
