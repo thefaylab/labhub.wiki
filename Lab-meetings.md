@@ -19,7 +19,7 @@ Spring 2021
 * 04/20: **Quantfish workshop: Dr. Dan Linden - Bycatch estimation in commercial fisheries**
 * 04/27: 4pm meeting - RW's PhD defense!!!
 * 05/04: **Quantfish workshop: Dr. Hem Nalini Morzaria-Luna - TBD**
-* 05/11: End of semester 
+* 05/11: Angelia introduction presentation & summer planning 
 
 
 Fall 2020
