@@ -1,6 +1,27 @@
 ### Fay lab meeting schedule
 
 In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245) but are being held remotely for now.
+
+ 
+Summer 2021
+* 05/11: Angelia introduction presentation & summer planning 
+* 05/18: Tips/tricks share - AH lead
+* 05/25: Book Club 
+* 06/01: publishing your blog - JC lead
+* 06/08: Book Club  (GF at WGNARS)
+* 06/15:  (CAPAM M Workshop - time doesn't conflict with our meeting)
+* 06/22: NO MEETING (Multispecies Modeling Workshop) 
+* 06/29: Book Club 
+* 07/06: NO MEETING - useR! 2021 
+* 07/13: Book Club (GF on vacation) 
+* 07/20: 
+* 07/27: Book Club
+* 08/03:  
+* 08/10: Book Club  
+* 08/17:        (GF away, ASMFC MSE workshop)
+* 08/24: Book Club
+* 08/31: Fall semester Eve!
+
  
 Spring 2021
 * 01/19: Spring semester planning
