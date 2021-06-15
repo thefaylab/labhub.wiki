@@ -6,20 +6,20 @@ In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245) bu
 Summer 2021
 * 05/11: Angelia introduction presentation & summer planning 
 * 05/18: Tips/tricks share - AH lead
-* 05/25: Book Club 
-* 06/01: publishing your blog - JC lead
-* 06/08: Book Club  (GF at WGNARS)
-* 06/15:  (CAPAM M Workshop - time doesn't conflict with our meeting)
+* 05/25: Book Club #1
+* 06/01: mentorship training - RW lead
+* 06/08: Book Club #2 (GF at WGNARS)
+* 06/15: Make it bloggy - JC lead 
 * 06/22: NO MEETING (Multispecies Modeling Workshop) 
-* 06/29: Book Club 
+* 06/29: Book Club #3 - AM lead
 * 07/06: NO MEETING - useR! 2021 
-* 07/13: Book Club (GF on vacation) 
-* 07/20: 
-* 07/27: Book Club
-* 08/03:  
-* 08/10: Book Club  
-* 08/17:        (GF away, ASMFC MSE workshop)
-* 08/24: Book Club
+* 07/13: Book Club #4 - JC lead (GF on vacation) 
+* 07/20: Chalk talk - AH
+* 07/27: Book Club #5
+* 08/03: Chalk talk/thesis proposal - LM
+* 08/10: Book Club #6 - AH lead
+* 08/17: ??     (GF away, ASMFC MSE workshop)
+* 08/24: Book Club #7
 * 08/31: Fall semester Eve!
 
  
