@@ -18,7 +18,7 @@ Summer 2021
 * 07/27: Book Club #5
 * 08/03: Chalk talk/thesis proposal - LM
 * 08/10: Book Club #6 - AH lead
-* 08/17: ??     (GF away, ASMFC MSE workshop)
+* 08/17: ??     (GF away, ASMFC MSE workshop; JC on vacation)
 * 08/24: Book Club #7
 * 08/31: Fall semester Eve!
 
