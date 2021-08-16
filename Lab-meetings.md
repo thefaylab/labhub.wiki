@@ -2,6 +2,24 @@
 
 In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245) but are being held remotely for now.
  
+Fall 2021
+* 09/07:
+* 09/14:
+* 09/21:
+* 09/28:
+* 10/05:
+* 10/12:
+* 10/19:
+* 10/26:
+* 11/02:
+* 11/09:
+* 11/16:
+* 11/23:
+* 11/30:
+* 12/07:
+* 12/14:
+
+
 Summer 2021
 * 05/11: Angelia introduction presentation & summer planning 
 * 05/18: Tips/tricks share - AH lead
