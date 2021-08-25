@@ -7,7 +7,7 @@ Fall 2021
 * 09/14: Intros
 * 09/21: JC wrap up
 * 09/28: Lab devday
-* 10/05: Quantfish?
+* 10/05: Quantfish: Talya tenBrink (NOAA) on data visualization for the public
 * 10/12: (Monday class schedule)
 * 10/19: Quantfish?
 * 10/26: No meeting (SSEEP workshop)
