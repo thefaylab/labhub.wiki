@@ -3,20 +3,20 @@
 In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245) but are being held remotely for now.
  
 Fall 2021
-* 09/07:
-* 09/14:
-* 09/21:
-* 09/28:
-* 10/05:
+* 09/07: LM proposal chalk talk (GF at MAFMC SSC)
+* 09/14: Intros
+* 09/21: JC wrap up
+* 09/28: Lab devday
+* 10/05: Quantfish?
 * 10/12: (Monday class schedule)
-* 10/19:
-* 10/26:
-* 11/02:
-* 11/09:
-* 11/16:
-* 11/23:
+* 10/19: Quantfish?
+* 10/26: No meeting (SSEEP workshop)
+* 11/02: 
+* 11/09: Quantfish?
+* 11/16: Amanda practice defense
+* 11/23: Quantfish?
 * 11/30:
-* 12/07: (Last day of Fall classes!)
+* 12/07: Quantfish? (Last day of Fall classes!)
 * 12/14:
 * 12/21:
 
