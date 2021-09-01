@@ -9,7 +9,7 @@ Fall 2021
 * 09/28: Lab devday
 * 10/05: Quantfish: Talya tenBrink (NOAA) on data visualization for the public
 * 10/12: (Monday class schedule)
-* 10/19: Quantfish?
+* 10/19: Quantfish: Kevin Pluck live-coding demonstration on animated data viz (Java/R)
 * 10/26: No meeting (SSEEP workshop)
 * 11/02: 
 * 11/09: Quantfish?
