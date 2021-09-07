@@ -10,7 +10,7 @@ Fall 2021
 * 10/05: Quantfish: Talya tenBrink (NOAA) on data visualization for the public
 * 10/12: (Monday class schedule) [Mon afternoon outing to sculpture park?]
 * 10/19: Quantfish: Kevin Pluck live-coding demonstration on animated data viz (Java/R)
-* 10/26: AM - SSEEP dashboard overview, ESRI product overview
+* 10/26: 
 * 11/02: 
 * 11/09: Quantfish?
 * 11/16: Amanda practice defense
