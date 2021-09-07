@@ -6,13 +6,13 @@ Fall 2021
 * 09/07: LM proposal chalk talk (GF at MAFMC SSC)
 * 09/14: Intros, discussion on Shoemaker et al. paper on reading technical methods
 * 09/21: Openscapes github clinic? / JC wrap up
-* 09/28: 
+* 09/28: Lab devday
 * 10/05: Quantfish: Talya tenBrink (NOAA) on data visualization for the public
-* 10/12: (Monday class schedule) [Mon afternoon outing to sculpture park?]
+* 10/12: Angelia - SSEEP dashboard overview, ESRI product overview (Monday class schedule) [Mon afternoon outing to sculpture park?]
 * 10/19: Quantfish: Kevin Pluck live-coding demonstration on animated data viz (Java/R)
 * 10/26: 
 * 11/02: 
-* 11/09: Quantfish?
+* 11/09: Quantfish? [AFS annual meeting happening this week]
 * 11/16: Amanda practice defense
 * 11/23: Quantfish?
 * 11/30:
