@@ -5,7 +5,7 @@ In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245) bu
 Fall 2021
 * 09/07: LM proposal chalk talk (GF at MAFMC SSC)
 * 09/14: Intros, discussion on Shoemaker et al. paper on reading technical methods
-* 09/21: Openscapes github clinic? / JC wrap up
+* 09/21: Openscapes github clinic & Intros
 * 09/28: Lab devday
 * 10/05: Quantfish: Talya tenBrink (NOAA) on data visualization for the public
 * 10/12: Angelia - SSEEP dashboard overview, ESRI product overview (Monday class schedule) [Mon afternoon outing to sculpture park?]
