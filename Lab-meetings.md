@@ -14,7 +14,7 @@ Fall 2021 - Meetings this semester were held every Wednesday from 11:00AM - 12:3
 * 11/10: [Lucey et al. 2020. Evaluating fishery management strategies using an ecosystem model as an operating model.](https://www.sciencedirect.com/science/article/pii/S0165783620302976) 
 * 11/24: NO MEETING - THANKSGIVING BREAK
 * 11/17: Tia Maria's Lab Lunch
-* 12/01: [UW SAFS Think Tank: Nicholas Ducharme-Barth Video] (https://www.youtube.com/watch?v=BkAj3HMQcNg&t=2720s) Discussion.
+* 12/01: [UW SAFS Think Tank: Nicholas Ducharme-Barth Video](https://www.youtube.com/watch?v=BkAj3HMQcNg&t=2720s) Discussion.
 * 12/08: Quantfish: Kylee Dunham (USGS) on integrated population models and decision analysis.
 * 12/15: Tentative Port Walk and Tour 
 * 12/22: Angelia & Catalina - Presentation on potential modeling packages and review of CINAR presenters
