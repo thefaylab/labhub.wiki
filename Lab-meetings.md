@@ -8,17 +8,16 @@ Fall 2021
 * 09/21: Openscapes github clinic & Intros
 * 09/28: Lab devday
 * 10/05: Quantfish: Talya tenBrink (NOAA) on data visualization for the public
-* 10/13: Angelia - SSEEP dashboard overview, ESRI product overview (Monday class schedule) [Mon afternoon outing to sculpture park?]
+* 10/13: Angelia - SSEEP dashboard overview, ESRI product overview (Monday class schedule)
 * 10/19: Quantfish: Kevin Pluck live-coding demonstration on animated data viz (Java/R)
 * 10/27: Openscapes Pathways Discussion
 * 11/03: Chalk Talk - Abstracts for ICES Early Career Scientist Conference
-* 11/10: Quantfish? [AFS annual meeting happening this week]
-* 11/17: Amanda practice defense
-* 11/24: Quantfish?
-* 12/01:
-* 12/08: Quantfish? (Last day of Fall classes!)
-* 12/15:
-* 12/22:
+* 11/10: [Lucey et al. 2020. Evaluating fishery management strategies using an ecosystem model as an operating model.](https://www.sciencedirect.com/science/article/pii/S0165783620302976) 
+* 11/17: Tia Maria's Lab Lunch
+* 12/01:[UW SAFS Think Tank: Nicholas Ducharme-Barth Video] (https://www.youtube.com/watch?v=BkAj3HMQcNg&t=2720s) Discussion.
+* 12/08: Quantfish: Kylee Dunham (USGS) on integrated population models and decision analysis.
+* 12/15: Tentative Port Walk and Tour 
+* 12/22: Angelia & Catalina - Presentation on potential modeling packages and review of CINAR presenters
 
 
 Summer 2021
