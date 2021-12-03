@@ -1,8 +1,7 @@
 ### Fay lab meeting schedule
 
-In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245) but are being held remotely for now.
- 
-Fall 2021
+
+Fall 2021 - Meetings this semester were held every Wednesday from 11:00AM - 12:30PM.
 * 09/07: LM proposal chalk talk (GF at MAFMC SSC)
 * 09/14: Intros, discussion on Shoemaker et al. paper on reading technical methods
 * 09/21: Openscapes github clinic & Intros
@@ -13,12 +12,14 @@ Fall 2021
 * 10/27: Openscapes Pathways Discussion
 * 11/03: Chalk Talk - Abstracts for ICES Early Career Scientist Conference
 * 11/10: [Lucey et al. 2020. Evaluating fishery management strategies using an ecosystem model as an operating model.](https://www.sciencedirect.com/science/article/pii/S0165783620302976) 
+* 11/24: NO MEETING - THANKSGIVING BREAK
 * 11/17: Tia Maria's Lab Lunch
-* 12/01:[UW SAFS Think Tank: Nicholas Ducharme-Barth Video] (https://www.youtube.com/watch?v=BkAj3HMQcNg&t=2720s) Discussion.
+* 12/01: [UW SAFS Think Tank: Nicholas Ducharme-Barth Video] (https://www.youtube.com/watch?v=BkAj3HMQcNg&t=2720s) Discussion.
 * 12/08: Quantfish: Kylee Dunham (USGS) on integrated population models and decision analysis.
 * 12/15: Tentative Port Walk and Tour 
 * 12/22: Angelia & Catalina - Presentation on potential modeling packages and review of CINAR presenters
 
+In general, lab meetings are on Tuesdays from 1-2:30 in the lab (SMAST-E 245) but are being held remotely for now.
 
 Summer 2021
 * 05/11: Angelia introduction presentation & summer planning 
